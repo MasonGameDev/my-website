@@ -87,11 +87,17 @@
                 }
             ]
         },
+        
         {
-            "id": 11,
-            "title": "Aurellia AI — Development Day 3!",
-            "category": "Development Log",
-            "content": "Day 3 of Aurellia AI development focused on connecting the project's core components and preparing its first training-data pipeline. The AurelliaEngine now coordinates text processing, vocabulary management, numerical encoding, decoding, and vocabulary persistence. A JSON-based save/load system was implemented, allowing Aurellia to preserve its vocabulary between program launches. Automatic vocabulary loading was also added. Next, a Dataset component was created to load external training text. Aurellia successfully loaded 12 training sentences, processed them into numerical token sequences, and built a vocabulary containing 24 entries, including the unknown token. Dataset statistics were added, reporting 12 sentences and 35 total tokens. Finally, a dataset report generator was implemented to display dataset and encoding status. One small issue remains: the latest test output reports zero processed sentences, so this will be investigated in the next development session. The project is progressing toward its December 23, 2026 completion target."
+            "date": "2026-11-12",
+            "articles": [
+                {
+                    "id": 11,
+                    "title": "Aurellia AI — Development Day 3!",
+                    "category": "Development Log",
+                    "content": "Day 3 of Aurellia AI development focused on connecting the project's core components and preparing its first training-data pipeline. The AurelliaEngine now coordinates text processing, vocabulary management, numerical encoding, decoding, and vocabulary persistence. A JSON-based save/load system was implemented, allowing Aurellia to preserve its vocabulary between program launches. Automatic vocabulary loading was also added. Next, a Dataset component was created to load external training text. Aurellia successfully loaded 12 training sentences, processed them into numerical token sequences, and built a vocabulary containing 24 entries, including the unknown token. Dataset statistics were added, reporting 12 sentences and 35 total tokens. Finally, a dataset report generator was implemented to display dataset and encoding status. One small issue remains: the latest test output reports zero processed sentences, so this will be investigated in the next development session. The project is progressing toward its December 23, 2026 completion target."
+                }
+            ]
         }
     ]
 }
