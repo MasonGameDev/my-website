@@ -98,6 +98,17 @@
                     "content": "Day 3 of Aurellia AI development focused on connecting the project's core components and preparing its first training-data pipeline. The AurelliaEngine now coordinates text processing, vocabulary management, numerical encoding, decoding, and vocabulary persistence. A JSON-based save/load system was implemented, allowing Aurellia to preserve its vocabulary between program launches. Automatic vocabulary loading was also added. Next, a Dataset component was created to load external training text. Aurellia successfully loaded 12 training sentences, processed them into numerical token sequences, and built a vocabulary containing 24 entries, including the unknown token. Dataset statistics were added, reporting 12 sentences and 35 total tokens. Finally, a dataset report generator was implemented to display dataset and encoding status. One small issue remains: the latest test output reports zero processed sentences, so this will be investigated in the next development session. The project is progressing toward its December 23, 2026 completion target."
                 }
             ]
+        },
+        {
+            "date": "2026-11-18",
+            "articles": [
+                {
+                    "id": 12,
+                    "title": "Aurellia AI — Development Day 4!",
+                    "category": "Development Log",
+                    "content": "Day 4 of Aurellia AI development focused on completing the training-data preparation pipeline and beginning the implementation of Aurellia's own neural network system. I continued developing the Dataset component, adding functionality to generate next-token prediction examples from processed sentences. Each training example consists of an input sequence and its corresponding target token, allowing Aurellia to learn which token should come next based on the preceding context. I also implemented fixed-length context preparation, padding shorter sequences so that every training example contains exactly three input token IDs. A training statistics method was added to report the number of prepared examples and the context size. Testing confirmed that the dataset successfully loads 12 sentences, processes 35 total tokens, maintains a vocabulary of 25 entries, and generates 23 prepared training examples. After completing the training-data pipeline, I began building Aurellia's neural network architecture entirely from scratch using Python. Rather than relying on PyTorch to implement the learning system, I decided to develop the underlying neural network mathematics myself. The initial NeuralNetwork class now supports configurable input, hidden, and output layer sizes. I implemented random initialization for the input-to-hidden and hidden-to-output weight matrices, along with separate bias values for both layers. The initial architecture was tested successfully using 48 input values, 64 hidden neurons, and 25 output neurons. This establishes the structural foundation for Aurellia's first neural network. The next stage will involve implementing forward propagation, allowing numerical inputs to pass through the network and produce output predictions. From there, development will progress toward loss calculations, backpropagation, gradient descent, and eventually actual model training. Aurellia has officially moved beyond preparing training data and has begun implementing the neural network that will eventually learn from it!"
+                }
+            ]
         }
     ]
 }
