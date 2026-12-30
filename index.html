@@ -9,24 +9,29 @@
     <body>
         <header>
             <h1>Welcome to My Website</h1>
-            <nav>
+            <nav aria-label="Main navigation">
                 <ul>
-                    <li><a href="index.html">Home Page</a></li>
+                    <li><a href="index.html" aria-current="page">Home Page</a></li>
                     <li><a href="pages/bio.html">Bio</a></li>
                     <li><a href="pages/voting.html">Voting</a></li>
                     <li><a href="pages/roadmap.html">Roadmap</a></li>
+                    <li><a href="pages/releaseSchedule.html">Release Schedule</a></li>
                     <li><a href="pages/pcs.html">PC Build</a></li>
                     <li><a href="pages/pythonPlayground/main.html">Python Playground</a></li>
                 </ul>
             </nav>
         </header>
-        <button onclick="alert('Donate is still in development!')">Donate</button>
-        <h2>Welcome viewers!</h2>
-        <p>This is the first version of the third redo of my website, and I hope you enjoy it! you can read my bio or check out any of my projects I've made.</p>
-        <section id="developer-news">
-            <h1>Developer News</h1>
-            <div id="news-content"></div>
-        </section>
+        <main>
+            <section class="home-intro">
+                <h2>Welcome viewers!</h2>
+                <p>This is the first version of the third redo of my website, and I hope you enjoy it! You can read my bio or check out any of my projects I've made.</p>
+                <button class="donate-button" onclick="alert('Donate is still in development!')">Donate</button>
+            </section>
+            <section id="developer-news">
+                <h2>Developer News</h2>
+                <div id="news-content"></div>
+            </section>
+        </main>
         <footer>
             <p>&copy; 2026 Mason Industries. All rights reserved.</p>
             <p>Innovation. Engineering. Excellence.</p>
